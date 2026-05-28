@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<HBox prefHeight="200.0" prefWidth="600.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.jamyaps.controller.AddReviewController">
+
+    <children>
+
+        <!-- Podcast Info -->
+        <VBox prefHeight="200.0" prefWidth="380.0" spacing="5.0">
+            <children>
+                <HBox prefHeight="40.0" prefWidth="380.0">
+                    <children>
+                  <TextField fx:id="titleInput" prefHeight="30.0" prefWidth="240.0" promptText="Type a title here......" />
+                  <TextField fx:id="scoreInput" prefHeight="26.0" prefWidth="23.0" promptText="#">
+                     <HBox.margin>
+                        <Insets left="20.0" />
+                     </HBox.margin></TextField>
+                        <Label text="/10">
+                            <font>
+                                <Font size="20.0" />
+                            </font>
+                     <HBox.margin>
+                        <Insets left="5.0" />
+                     </HBox.margin></Label>
+                    </children>
+                </HBox>
+            <TextArea fx:id="bodyInput" prefHeight="200.0" prefWidth="200.0" promptText="Write your review here....." />
+            </children>
+        </VBox>
+
+        <!-- Action Buttons -->
+        <VBox alignment="CENTER" prefHeight="200.0" prefWidth="150.0" spacing="10.0">
+            <children>
+                <Button fx:id="submitReview" mnemonicParsing="false" onAction="#onSubmitReviewButton" text="Submit Review" />
+            </children>
+        </VBox>
+
+    </children>
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+</HBox>

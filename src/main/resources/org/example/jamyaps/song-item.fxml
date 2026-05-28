@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<HBox prefHeight="200.0" prefWidth="600.0" spacing="20.0" alignment="CENTER_LEFT"
+      xmlns="http://javafx.com/javafx/17.0.12"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.jamyaps.controller.itemSpotify.TrackItemSpotifyController">
+
+
+   <!-- Song Cover -->
+   <VBox alignment="CENTER" prefWidth="150.0">
+      <ImageView fx:id="songImage" fitHeight="150.0" fitWidth="150.0" pickOnBounds="true" preserveRatio="true" />
+   </VBox>
+
+   <!-- Song Info -->
+   <VBox alignment="TOP_LEFT" spacing="5.0" prefWidth="250.0">
+      <Label fx:id="songName" text="[SONG NAME]">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="songDescription" text="[Song Description]" wrapText="true" prefWidth="220.0" />
+       <Label fx:id="likeStatus" wrapText="true" prefWidth="220.0" />
+   </VBox>
+
+   <!-- Action Buttons -->
+   <VBox alignment="CENTER" spacing="10.0" prefWidth="200.0">
+      <Button fx:id="toSongPage" onAction="#onItemButton" mnemonicParsing="false" text="Song Page" maxWidth="Infinity"/>
+      <Button fx:id="toArtistPage" onAction="#onOpenArtistPage" mnemonicParsing="false" text="Artist Page" maxWidth="Infinity"/>
+      <Button fx:id="playSongButton" onAction="#onPlayItemButton" mnemonicParsing="false" text="Play Song" maxWidth="Infinity"/>
+       <Button fx:id="likeSongButton" onAction="#onLikeButton" mnemonicParsing="false" text="Like Song" maxWidth="Infinity"/>
+   </VBox>
+
+</HBox>
+

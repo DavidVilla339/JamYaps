@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.jamyaps.controller.page.HomePageController">
+
+    <!-- LEFT: sidebar -->
+    <left>
+        <fx:include fx:id="sidebar" source="sidebar.fxml"/>
+    </left>
+
+    <!-- TOP: header -->
+    <top>
+        <VBox spacing="20" alignment="TOP_CENTER" BorderPane.alignment="CENTER">
+            <!-- SEARCH BAR -->
+            <HBox spacing="10" alignment="CENTER" maxWidth="450">
+                <TextField fx:id="searchBar" HBox.hgrow="ALWAYS" promptText="Search..."/>
+                <Button fx:id="searchButton" text="Search" onAction="#onSearchButton"/>
+            </HBox>
+
+            <!-- TITLE -->
+            <Label text="JamYaps" alignment="CENTER" textAlignment="CENTER">
+                <font>
+                    <Font size="35"/>
+                </font>
+            </Label>
+
+            <!-- LOGO -->
+            <ImageView fitHeight="150" preserveRatio="true">
+                <image>
+                    <Image url="@../../../Images/logo.png"/>
+                </image>
+            </ImageView>
+        </VBox>
+    </top>
+
+    <!-- CENTER: main content -->
+    <center>
+        <ScrollPane fitToWidth="true" fitToHeight="true" BorderPane.alignment="CENTER">
+            <content>
+                <GridPane fx:id="homeGrid" hgap="10" vgap="10" alignment="CENTER">
+                    <columnConstraints>
+                        <ColumnConstraints hgrow="ALWAYS" minWidth="100"/>
+                        <ColumnConstraints hgrow="ALWAYS" minWidth="100"/>
+                    </columnConstraints>
+                    <rowConstraints>
+                        <RowConstraints vgrow="SOMETIMES"/>
+                        <RowConstraints vgrow="SOMETIMES"/>
+                        <RowConstraints vgrow="SOMETIMES"/>
+                    </rowConstraints>
+                    <padding>
+                        <Insets top="20" right="40" bottom="20" left="40"/>
+                    </padding>
+                </GridPane>
+            </content>
+        </ScrollPane>
+    </center>
+</BorderPane>

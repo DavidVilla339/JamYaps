@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="700.0" prefWidth="900.0"
+            xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.jamyaps.controller.page.AlbumsPageController">
+
+    <!-- SIDEBAR -->
+    <left>
+        <fx:include source="sidebar.fxml" />
+    </left>
+
+    <!-- MAIN CONTENT AREA -->
+    <center>
+        <ScrollPane fitToWidth="true" fitToHeight="true" style="-fx-background-color: transparent;">
+            <content>
+                <VBox alignment="TOP_CENTER" spacing="25.0" style="-fx-padding: 20;" VBox.vgrow="ALWAYS">
+
+                    <!-- PAGE HEADER -->
+                    <HBox alignment="CENTER_LEFT" spacing="10">
+                        <Label style="-fx-font-size: 30px; -fx-font-weight: bold;" text="Albums" />
+                        <Button fx:id="seeMoreButton" mnemonicParsing="false" text="See More" />
+                    </HBox>
+
+                    <!-- GRID FOR ALBUM ITEMS -->
+                    <GridPane fx:id="albumGrid" hgap="20" vgap="20" maxWidth="Infinity">
+                        <columnConstraints>
+                            <ColumnConstraints hgrow="ALWAYS" minWidth="200.0"/>
+                            <ColumnConstraints hgrow="ALWAYS" minWidth="200.0"/>
+                        </columnConstraints>
+                        <rowConstraints>
+                            <RowConstraints vgrow="ALWAYS"/>
+                            <RowConstraints vgrow="ALWAYS"/>
+                            <RowConstraints vgrow="ALWAYS"/>
+                        </rowConstraints>
+                    </GridPane>
+
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+
+</BorderPane>

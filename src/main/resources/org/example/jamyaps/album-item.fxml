@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<HBox spacing="20"
+      alignment="CENTER_LEFT"
+      xmlns="http://javafx.com/javafx/17.0.12"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.jamyaps.controller.itemSpotify.AlbumItemSpotifyController">
+
+    <children>
+
+        <!-- Album Art -->
+        <VBox alignment="CENTER">
+            <children>
+                <ImageView fx:id="albumCover"
+                           fitHeight="150"
+                           fitWidth="150"
+                           preserveRatio="true"/>
+            </children>
+        </VBox>
+
+        <!-- Album Info -->
+        <VBox spacing="5">
+            <children>
+                <Label fx:id="albumName" text="[Album Name]"
+                       style="-fx-font-size: 20px; -fx-font-weight: bold;" />
+
+                <Label fx:id="albumArtist" text="[Artist Name]" />
+
+                <!-- wrapText auto-sizes when VBox grows -->
+                <Label fx:id="albumDescription"
+                       text="[Album Description]"
+                       wrapText="true" />
+            </children>
+
+            <!-- Makes this VBox stretch horizontally -->
+            <HBox.hgrow>
+                <Priority fx:value="ALWAYS"/>
+            </HBox.hgrow>
+        </VBox>
+
+        <!-- Action Buttons -->
+        <VBox alignment="CENTER" spacing="10">
+            <children>
+                <Button text="Open Album Page" onAction="#onItemButton" />
+                <Button text="Play Album" />
+            </children>
+        </VBox>
+
+    </children>
+
+</HBox>

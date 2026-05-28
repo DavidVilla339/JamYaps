@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<HBox spacing="20.0" prefHeight="200.0" prefWidth="600.0"
+      xmlns="http://javafx.com/javafx/17.0.12"
+      xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.jamyaps.controller.itemDB.UserItemController">
+
+    <children>
+
+        <!-- Album Art -->
+        <VBox prefHeight="200.0" prefWidth="150.0" alignment="CENTER">
+            <children>
+                <ImageView fx:id="albumCover" fitHeight="150.0" fitWidth="150.0"
+                           pickOnBounds="true" preserveRatio="true" />
+            </children>
+        </VBox>
+
+        <!-- Album Info -->
+        <VBox prefHeight="200.0" prefWidth="250.0" spacing="5.0">
+            <children>
+                <Label fx:id="userName" text="[User Name]">
+                    <style>
+                        -fx-font-size: 20px;
+                        -fx-font-weight: bold;
+                    </style>
+                </Label>
+                <Label fx:id="userReview" text="[Review Description]" wrapText="true" prefWidth="220.0" />
+            </children>
+        </VBox>
+
+        <!-- Action Buttons -->
+        <VBox alignment="CENTER" prefHeight="200.0" prefWidth="150.0" spacing="10.0">
+        </VBox>
+
+    </children>
+</HBox>

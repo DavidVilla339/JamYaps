@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.jamyaps.controller.SignUpController">
+
+    <!-- LEFT SIDE (same as login page) -->
+    <left>
+        <VBox alignment="CENTER" spacing="20" BorderPane.alignment="CENTER">
+            <Label text="Welcome to JamYaps">
+                <font>
+                    <Font size="28" />
+                </font>
+                <VBox.margin>
+                    <Insets top="60" />
+                </VBox.margin>
+            </Label>
+
+            <ImageView fitHeight="180" preserveRatio="true">
+                <image>
+                    <Image url="@../../../Images/logo.png" />
+                </image>
+            </ImageView>
+         <BorderPane.margin>
+            <Insets left="5.0" />
+         </BorderPane.margin>
+        </VBox>
+    </left>
+
+    <!-- RIGHT SIDE – MATCHED TO LOGIN PAGE -->
+    <center>
+        <VBox alignment="CENTER" maxWidth="450" spacing="20" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets bottom="40" left="60" right="60" top="40" />
+            </padding>
+
+            <!-- USERNAME -->
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <Label prefWidth="80" text="Username">
+                    <font>
+                        <Font size="16" />
+                    </font>
+                </Label>
+                <TextField fx:id="usernameInput" HBox.hgrow="ALWAYS" />
+            </HBox>
+
+            <!-- EMAIL -->
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <Label prefWidth="80" text="Email">
+                    <font>
+                        <Font size="16" />
+                    </font>
+                </Label>
+                <TextField fx:id="emailInput" HBox.hgrow="ALWAYS" />
+            </HBox>
+
+            <!-- PASSWORD -->
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <Label prefWidth="80" text="Password">
+                    <font>
+                        <Font size="16" />
+                    </font>
+                </Label>
+                <PasswordField fx:id="passwordInput" HBox.hgrow="ALWAYS" />
+            </HBox>
+
+            <!-- SIGN UP BUTTON -->
+            <Button fx:id="signUp" maxWidth="Infinity" onAction="#onCreateAccountButton" text="Sign up" />
+
+            <!-- LABEL -->
+            <Label text="Already a member?" textAlignment="CENTER">
+                <font>
+                    <Font size="15" />
+                </font>
+            </Label>
+
+            <!-- SIGN IN BUTTON -->
+            <Button fx:id="toSignIn" maxWidth="Infinity" onAction="#onLogInButton" text="Sign in" />
+        </VBox>
+    </center>
+
+</BorderPane>

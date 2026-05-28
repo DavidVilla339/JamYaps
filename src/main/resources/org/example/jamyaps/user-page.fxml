@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="700.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.jamyaps.controller.itemPageDB.UserItemPageController">
+
+    <!-- Sidebar -->
+    <left>
+        <fx:include source="sidebar.fxml" />
+    </left>
+
+    <!-- Main content -->
+    <center>
+        <ScrollPane fitToWidth="true" style="-fx-background-color: transparent;">
+            <content>
+                <VBox alignment="TOP_CENTER" spacing="25.0" style="-fx-padding: 20;">
+
+                    <!-- Profile Header -->
+                    <HBox alignment="CENTER_LEFT" spacing="20">
+
+                        <ImageView fx:id="profileImage"  fitHeight="80.0" fitWidth="80.0" style="-fx-padding: 20;">
+                            <Image url="@../../../Images/img.png" />
+                        </ImageView>
+                        <VBox alignment="TOP_LEFT" spacing="10">
+                            <Label fx:id="username" style="-fx-font-size: 25px; -fx-font-weight: bold;" text="[Username]" />
+
+                            <HBox alignment="CENTER_LEFT" spacing="30">
+                                <VBox alignment="CENTER_LEFT">
+                                    <Label text="Songs liked" />
+                                    <Label fx:id="likeNumber" text="[0]" />
+                                </VBox>
+                                <VBox alignment="CENTER_LEFT">
+                                    <Label text="Followers" />
+                                    <Label fx:id="followerNumber" text="[0]" />
+                                </VBox>
+                                <VBox alignment="CENTER_LEFT">
+                                    <Label text="Following" />
+                                    <Label fx:id="followingNumber" text="[0]" />
+                                </VBox>
+                            </HBox>
+                        </VBox>
+                    </HBox>
+
+                    <!-- Recently Liked Songs Header -->
+                    <HBox alignment="CENTER_LEFT">
+                        <Label style="-fx-font-size: 20px; -fx-font-weight: bold;" text="Recently Liked Songs:" />
+                    </HBox>
+
+                    <!-- Grid of liked songs -->
+                    <GridPane fx:id="likedSongsGrid" hgap="20" prefWidth="753.0" vgap="20">
+                        <columnConstraints>
+                            <ColumnConstraints hgrow="ALWAYS" minWidth="150" />
+                            <ColumnConstraints hgrow="ALWAYS" minWidth="150" />
+                        </columnConstraints>
+                        <!-- Remove fixed rowConstraints for dynamic growth -->
+                    </GridPane>
+
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+
+</BorderPane>

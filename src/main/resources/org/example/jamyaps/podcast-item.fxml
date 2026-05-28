@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<HBox prefHeight="200.0" prefWidth="600.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12"
+      xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.jamyaps.controller.itemSpotify.PodcastItemSpotifyController">
+
+    <children>
+
+        <!-- Podcast Cover -->
+        <VBox alignment="CENTER" prefHeight="200.0" prefWidth="150.0">
+            <children>
+                <ImageView fx:id="podcastCover" fitHeight="150.0" fitWidth="150.0" pickOnBounds="true" preserveRatio="true" />
+            </children>
+        </VBox>
+
+        <!-- Podcast Info -->
+        <VBox prefHeight="200.0" prefWidth="250.0" spacing="5.0">
+            <children>
+                <Label fx:id="podcastName" text="[Podcast Title]">
+                    <style>
+                        -fx-font-size: 20px;
+                        -fx-font-weight: bold;
+                    </style>
+                </Label>
+                <Label fx:id="podcastDescription" prefWidth="220.0" text="[Podcast Description]" wrapText="true" />
+            </children>
+        </VBox>
+
+        <!-- Action Buttons -->
+        <VBox alignment="CENTER" prefHeight="200.0" prefWidth="150.0" spacing="10.0">
+            <children>
+                <Button fx:id="openPodcastButton" onAction="#onItemButton" mnemonicParsing="false" text="Open Podcast Page" />
+                <Button fx:id="playLatestButton" mnemonicParsing="false" text="Play Latest Episode" />
+            </children>
+        </VBox>
+
+    </children>
+</HBox>
+
+
+

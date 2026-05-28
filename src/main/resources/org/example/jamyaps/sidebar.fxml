@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="TOP_CENTER" prefHeight="500.0" prefWidth="105.0" spacing="10" style="-fx-background-color: #f4f4f4;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.jamyaps.controller.PageChangeController">
+
+    <padding>
+        <Insets bottom="10" left="5" right="5" top="10" />
+    </padding>
+
+    <children>
+        <Button fx:id="HomeButton" onAction="#onHomeButton" prefHeight="50" prefWidth="100" text="Home" />
+        <Button fx:id="SongButton" onAction="#onTracksButton" prefHeight="50" prefWidth="100" text="Songs" />
+        <Button fx:id="ArtistButton" onAction="#onArtistButton" prefHeight="50" prefWidth="100" text="Artist" />
+        <Button fx:id="AlbumsButton" onAction="#onAlbumButton" prefHeight="50" prefWidth="100" text="Albums" />
+        <Button fx:id="PodcastButton" onAction="#onPodcastButton" prefHeight="50" prefWidth="100" text="Podcasts" />
+        <Button fx:id="ProfileButton" onAction="#onProfileButton" prefHeight="50" prefWidth="100" text="Profile" />
+
+        <!-- Spacer to push the settings button lower -->
+        <Region VBox.vgrow="ALWAYS" />
+
+        <Button fx:id="SettingsButton" onAction="#onSettingsButton" prefHeight="50" prefWidth="100" text="Settings" />
+    </children>
+</VBox>
